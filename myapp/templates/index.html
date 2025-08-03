@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Top App Bar</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+      .topbar {
+        background-color: #6200ea;
+        color: white;
+        padding: 15px 30px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+      }
+      .topbar h1 {
+        margin: 0;
+        font-size: 1.5rem;
+      }
+      .topbar nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 20px;
+        font-size: 1rem;
+        transition: color 0.3s;
+      }
+      .topbar nav a:hover {
+        color: #ffcc00;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>My Website</h1>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <main style="padding: 20px">
+      <h2>Welcome to the Home Page</h2>
+      <p>This is a simple page with a top app bar.</p>
+    </main>
+  </body>
+</html>
